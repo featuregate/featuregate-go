@@ -1,0 +1,65 @@
+[
+  {
+    "name": "shared runtime vector",
+    "flagKey": "checkout",
+    "attributePath": "user.id",
+    "attributeValue": "user-123",
+    "bucket": 22
+  },
+  {
+    "name": "boolean",
+    "flagKey": "checkout",
+    "attributePath": "active",
+    "attributeValue": "true",
+    "bucket": 15
+  },
+  {
+    "name": "integral number",
+    "flagKey": "checkout",
+    "attributePath": "version",
+    "attributeValue": "1",
+    "bucket": 33
+  },
+  {
+    "name": "decimal threshold",
+    "flagKey": "checkout",
+    "attributePath": "ratio",
+    "attributeValue": "0.000001",
+    "bucket": 60
+  },
+  {
+    "name": "unicode",
+    "flagKey": "flag-🚀",
+    "attributePath": "profile.名",
+    "attributeValue": "café-東京",
+    "bucket": 58
+  },
+  {
+    "name": "negative zero",
+    "flagKey": "checkout",
+    "attributePath": "negativeZero",
+    "attributeValue": "0",
+    "bucket": 64
+  },
+  {
+    "name": "smallest subnormal",
+    "flagKey": "checkout",
+    "attributePath": "subnormal",
+    "attributeValue": "5e-324",
+    "bucket": 6
+  },
+  {
+    "name": "rounding boundary",
+    "flagKey": "checkout",
+    "attributePath": "rounding",
+    "attributeValue": "1.0000000000000002",
+    "bucket": 85
+  },
+  {
+    "name": "large exponent",
+    "flagKey": "checkout",
+    "attributePath": "large",
+    "attributeValue": "1e+21",
+    "bucket": 79
+  }
+]

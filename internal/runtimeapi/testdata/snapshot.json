@@ -1,0 +1,60 @@
+{
+  "snapshot": {
+    "version": "version-1",
+    "flags": [
+      {
+        "key": "checkout",
+        "type": "boolean",
+        "killSwitch": { "active": false },
+        "defaultValue": false,
+        "rules": [
+          {
+            "sortOrder": 20,
+            "conditionsMatch": "all",
+            "serveValue": false,
+            "conditions": [
+              {
+                "type": "attribute_match",
+                "sortOrder": 1,
+                "attributePath": "country",
+                "operator": "equals",
+                "value": "US",
+                "rolloutPercentage": null
+              }
+            ]
+          },
+          {
+            "sortOrder": 10,
+            "conditionsMatch": "all",
+            "serveValue": true,
+            "conditions": [
+              {
+                "type": "attribute_match",
+                "sortOrder": 2,
+                "attributePath": "country",
+                "operator": "equals",
+                "value": "AU",
+                "rolloutPercentage": null
+              },
+              {
+                "type": "percentage_rollout",
+                "sortOrder": 1,
+                "attributePath": "targetingKey",
+                "operator": null,
+                "value": null,
+                "rolloutPercentage": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "theme",
+        "type": "object",
+        "killSwitch": { "active": false },
+        "defaultValue": { "mode": "dark", "contrast": 1.5 },
+        "rules": []
+      }
+    ]
+  }
+}
