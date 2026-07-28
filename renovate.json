@@ -1,9 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigests"
-  ],
+  "extends": ["github>featuregate/renovate-config//library.json"],
   "packageRules": [
     {
       "description": "Group non-major Go module updates",
@@ -11,11 +8,6 @@
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Go module dependencies",
       "postUpdateOptions": ["gomodTidy"]
-    },
-    {
-      "description": "Group GitHub Actions updates",
-      "matchManagers": ["github-actions"],
-      "groupName": "GitHub Actions"
     }
   ]
 }
