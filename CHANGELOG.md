@@ -7,6 +7,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-27
+
+### Deprecated
+
+- FeatureGate has shut down. This module is no longer maintained. No code changes since 0.1.0.
+
 ## [0.1.0] - 2026-07-22
 
 ### Added
@@ -20,5 +26,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   background error hook.
 - Race-safe client lifecycle, cancellation, coalesced refreshes, and idempotent shutdown.
 
-[Unreleased]: https://github.com/featuregate/featuregate-go/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/featuregate/featuregate-go/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/featuregate/featuregate-go/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/featuregate/featuregate-go/releases/tag/v0.1.0

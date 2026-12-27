@@ -6,6 +6,9 @@ The official server-side Go SDK for [FeatureGate](https://featuregate.dev). It l
 snapshot, evaluates flags locally, and keeps serving the last usable configuration through
 transient failures.
 
+> [!CAUTION]
+> **Deprecated:** FeatureGate has shut down. This SDK is no longer maintained and its API is offline.
+
 > [!WARNING]
 > **Beta status:** All `0.x` releases are unstable. Public APIs may change before `1.0.0`, and only
 > the latest `0.x` release is supported.
